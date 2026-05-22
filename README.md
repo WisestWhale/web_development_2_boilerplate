@@ -77,3 +77,12 @@ npm run dev
 The frontend will be available at **http://localhost:5173** (or the port shown in terminal)
 
 For detailed frontend documentation, see [frontend/README.md](./frontend/README.md)
+
+
+Credentials
+Admin Account
+Email hamzasultan610@gmail.com
+Password   123456(simple for conveninece)
+
+Hello professor i hope you enjoy my application Cheeersssss!!!!!
+And db may be automativally initialized in docker compose when you first run i hope it works in case not, the schema is already provided in backend/innit/d
