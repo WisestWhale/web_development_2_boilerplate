@@ -81,7 +81,7 @@ For detailed frontend documentation, see [frontend/README.md](./frontend/README.
 
 Credentials
 Admin Account
-Email hamzasultan610@gmail.com
+Email johndoe@gmail.com
 Password   123456(simple for conveninece)
 
 Hello professor i hope you enjoy my application Cheeersssss!!!!!
