@@ -84,5 +84,3 @@ Admin Account
 Email johndoe@gmail.com
 Password   123456(simple for conveninece)
 
-Hello professor i hope you enjoy my application Cheeersssss!!!!!
-And db may be automativally initialized in docker compose when you first run i hope it works in case not, the schema is already provided in backend/innit/d
